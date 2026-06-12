@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Hey You 😊</title>
+<style>
+    body {
+        background: #ffdde1;
+        background: linear-gradient(to right, #ee9ca7, #ffdde1);
+        font-family: Arial, sans-serif;
+        text-align: center;
+        margin-top: 100px;
+    }
+
+    h1 {
+        color: #333;
+        font-size: 2.5em;
+    }
+
+    .btn {
+        padding: 15px 30px;
+        font-size: 18px;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+        margin: 20px;
+        transition: 0.3s;
+    }
+
+    #yesBtn {
+        background-color: #4CAF50;
+        color: white;
+    }
+
+    #noBtn {
+        background-color: #f44336;
+        color: white;
+        position: absolute;
+    }
+</style>
+</head>
+<body>
+
+<h1>Do you love me? ❤️</h1>
+
+<button class="btn" id="yesBtn" onclick="yesClicked()">Yes 😊</button>
+<button class="btn" id="noBtn" onmouseover="moveButton()">No 😅</button>
+
+<script>
+function yesClicked() {
+    document.body.innerHTML = "<h1>Yay! I knew it 😍💖</h1><p>I Love you too 💖😉</p>";
+}
+
+function moveButton() {
+    let button = document.getElementById("noBtn");
+    let x = Math.random() * (window.innerWidth - 100);
+    let y = Math.random() * (window.innerHeight - 50);
+    button.style.left = x + "px";
+    button.style.top = y + "px";
+}
+</script>
+
+</body>
+</html>
